@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
 **Candidate Name:** Subash Venkat
-**Institution & Roll Identifier:** [Vellore Institute of Technology, Chennai | 23BCE1798]
-**GitHub Repository Link:** 
+**Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BCE1798
+**GitHub Repository Link:** https://github.com/LordSpudnik/yubi-challenge-bond-pricing-engine
 **Target Commit Hash:** 
 
 ## 1. Problem Definition
