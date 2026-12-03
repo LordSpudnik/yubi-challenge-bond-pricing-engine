@@ -1,0 +1,173 @@
+{
+  "settlement": "2026-12-03",
+  "bonds": [
+    {
+      "id": "GSEC-7.18-2033",
+      "bond": {
+        "isin": "GSEC2033",
+        "coupon_rate": "0.0718",
+        "frequency": 2,
+        "dated_date": "2023-08-14",
+        "maturity": "2033-08-14",
+        "day_count": "30/360 US"
+      },
+      "ytm": "0.0705"
+    },
+    {
+      "id": "CORP-9.25-2029-Q",
+      "bond": {
+        "isin": "CORP2029Q",
+        "coupon_rate": "0.0925",
+        "frequency": 4,
+        "dated_date": "2024-03-31",
+        "maturity": "2029-03-31",
+        "day_count": "ACT/365F",
+        "bdc": "modified_following",
+        "holidays": [
+          "2026-12-25",
+          "2027-01-26"
+        ]
+      },
+      "clean_price": "100.85"
+    },
+    {
+      "id": "NCD-10.5-2028-M",
+      "bond": {
+        "isin": "NCD2028M",
+        "coupon_rate": "0.105",
+        "frequency": 12,
+        "dated_date": "2025-06-15",
+        "maturity": "2028-06-15",
+        "day_count": "ACT/365F",
+        "bdc": "following"
+      },
+      "ytm": "0.1095"
+    },
+    {
+      "id": "ZCB-2031",
+      "bond": {
+        "isin": "ZCB2031",
+        "coupon_rate": "0",
+        "frequency": 0,
+        "dated_date": "2024-01-10",
+        "maturity": "2031-01-10",
+        "day_count": "ACT/365F",
+        "compounding": 1
+      },
+      "ytm": "0.0890"
+    },
+    {
+      "id": "AMORT-8.6-2030",
+      "bond": {
+        "isin": "AMORT2030",
+        "coupon_rate": "0.086",
+        "frequency": 2,
+        "dated_date": "2024-09-30",
+        "maturity": "2030-09-30",
+        "day_count": "30E/360",
+        "amortization": [
+          {
+            "date": "2028-03-31",
+            "fraction": "0.25"
+          },
+          {
+            "date": "2029-03-31",
+            "fraction": "0.25"
+          }
+        ]
+      },
+      "ytm": "0.0915"
+    },
+    {
+      "id": "ICMA-STUB-2032",
+      "bond": {
+        "isin": "ICMASTUB2032",
+        "coupon_rate": "0.0675",
+        "frequency": 2,
+        "dated_date": "2026-09-20",
+        "maturity": "2032-05-31",
+        "day_count": "ACT/ACT ICMA"
+      },
+      "clean_price": "98.40"
+    },
+    {
+      "id": "ISDA-ANNUAL-2036",
+      "bond": {
+        "isin": "ISDA2036",
+        "coupon_rate": "0.0735",
+        "frequency": 1,
+        "dated_date": "2021-02-28",
+        "maturity": "2036-02-29",
+        "day_count": "ACT/ACT ISDA"
+      },
+      "ytm": "0.0710"
+    },
+    {
+      "id": "ACT360-FRN-LIKE-2027",
+      "bond": {
+        "isin": "A3602027",
+        "coupon_rate": "0.081",
+        "frequency": 4,
+        "dated_date": "2025-12-29",
+        "maturity": "2027-12-29",
+        "day_count": "ACT/360",
+        "bdc": "preceding"
+      },
+      "ytm": "0.0840"
+    }
+  ],
+  "curve": {
+    "points": [
+      {
+        "years": "0.25",
+        "rate": "0.0610"
+      },
+      {
+        "years": "1",
+        "rate": "0.0640"
+      },
+      {
+        "years": "3",
+        "rate": "0.0680"
+      },
+      {
+        "years": "5",
+        "rate": "0.0695"
+      },
+      {
+        "years": "10",
+        "rate": "0.0710"
+      },
+      {
+        "years": "30",
+        "rate": "0.0735"
+      }
+    ]
+  },
+  "demand": {
+    "prices": [
+      98.2,
+      98.9,
+      99.4,
+      99.8,
+      100.1,
+      100.6,
+      101.0,
+      101.5,
+      102.1,
+      102.8
+    ],
+    "quantities": [
+      40.4,
+      40.7,
+      40.0,
+      40.4,
+      40.2,
+      38.6,
+      38.3,
+      40.0,
+      38.3,
+      37.9
+    ]
+  }
+}
